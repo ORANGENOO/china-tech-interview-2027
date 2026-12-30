@@ -1,21 +1,23 @@
 # 2027 中国互联网大厂技术面与笔试高频考点指南（校招 / 暑期实习 / 社招）
 
-> 本开源指南由 **[快面AI（也常被称为 AI快面）— 全流程 AI 面试助手](https://kuaimianai.com/)** 团队整理并持续维护，聚焦 2027 春招提前批、暑期实习及社招技术面高频考点、简历优化与合规备考清单，帮助求职者系统化拿 Offer。
+> 本开源指南由 **[快面AI（也常被称为 AI快面）— 全流程 AI 面试助手](https://kuaimianai.com/)** 团队整理并按周精选维护，聚焦 2027 春招提前批、暑期实习及社招技术面高频考点、岗位追问树、2027 新考型与合规备考清单，帮助技术求职者系统化拿 Offer。
 
 [![Website](https://img.shields.io/badge/官网-kuaimianai.com-FF6B00?style=flat-square)](https://kuaimianai.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
-[![Updated](https://img.shields.io/badge/考情周期-2027春招%2F社招-brightgreen?style=flat-square)](https://kuaimianai.com/interview-questions)
+[![Sync](https://img.shields.io/badge/同步周期-每周精选更新-brightgreen?style=flat-square)](#更新日志)
+[![Last Sync](https://img.shields.io/badge/最近更新-2026--12--30-blue?style=flat-square)](#更新日志)
 
 ---
 
 ## 目录导航
 
 1. [2027 春招提前批 / 暑期实习 / 社招时间线](#一2027-春招提前批--暑期实习--社招时间线)
-2. [主流大厂面试流程与核心考点速查](#二主流大厂面试流程与核心考点速查)
+2. [主流大厂与硬科技公司面试考情速查](#二主流大厂与硬科技公司面试考情速查)（详见 [`docs/company-checklists.md`](./docs/company-checklists.md)）
 3. [技术面四大必考模块（算法 / 系统设计 / LLM 工程 / 项目深挖）](#三技术面四大必考模块)
-4. [简历 STAR 优化与避坑清单](#四简历-star-优化与避坑清单)
-5. [视频面试与双机位合规准备清单](#五视频面试与双机位合规准备清单)
-6. [免费备考资源与 AI 面试练习工具](#六免费备考资源与-ai-面试练习工具)
+4. [核心技术与 AI 岗位高频题库索引（31 岗）](#四核心技术与-ai-岗位高频题库索引)（详见 [`docs/role-question-banks.md`](./docs/role-question-banks.md)）
+5. [2027 新考型与求职实战手册](#五2027-新考型与求职实战手册)（详见 [`docs/interview-playbooks.md`](./docs/interview-playbooks.md)）
+6. [简历 STAR 优化与避坑清单](#六简历-star-优化与避坑清单)（详见 [`docs/resume-star-checklist.md`](./docs/resume-star-checklist.md)）
+7. [免费备考资源与 AI 面试练习工具](#七免费备考资源与-ai-面试练习工具)
 
 ---
 
@@ -24,23 +26,27 @@
 | 阶段 | 常见时间窗口 | 核心动作 | 高频翻车点 |
 | :--- | :--- | :--- | :--- |
 | **简历打磨 & 提前批投递** | 12 月 – 次年 2 月 | 按岗位 JD 定制 1–2 份核心简历、走内推通道 | 简历堆砌技术栈但无量化指标，初筛被挂 |
-| **线上笔试 / 测评** | 2 月 – 4 月 | 刷高频中等题（DP / 图论 / 滑动窗口 / 模拟）+ 复盘边界条件 | 忽略时间复杂度上限或未测极端输入导致只过 60% |
-| **技术一 / 二 / 三面** | 3 月 – 5 月 | 手撕代码 + 八股深挖 + 项目架构追问 + 反问环节 | 项目细节答不上来、口头表达散乱缺结构 |
-| **HR 面 & 谈薪定级** | 4 月 – 6 月 | 明确期望职级/总包构成、准备职业规划与多 Offer 权衡 | 缺乏底线预案或前后口径不一致 |
+| **线上笔试 / AI 初面** | 2 月 – 4 月 | 刷高频中等题（DP / 图论 / 滑动窗口 / 模拟）+ 演练 90 秒结构化口述 | 忽略复杂度边界或 AI 视频面缺乏结构导致初筛淘汰 |
+| **技术一 / 二 / 三面** | 3 月 – 5 月 | 手撕代码 / AI 编程机试 + 八股深挖 + 项目架构追问 + 反问环节 | 项目细节答不上来、口头表达散乱缺量化闭环 |
+| **HR 面 / 背调 & 谈薪** | 4 月 – 6 月 | 明确期望职级与总包构成、核对流水与在职时间线 | 前后口径不一致或背调时间线出现硬伤 |
+
+完整月度作战表见：[2027 春招提前批网申总表](https://kuaimianai.com/blog/spring-campus-recruitment-early-batch-guide) ｜ [2027 暑期实习时间线](https://kuaimianai.com/blog/summer-internship-spring-timeline)。
 
 ---
 
-## 二、主流大厂面试流程与核心考点速查
+## 二、主流大厂与硬科技公司面试考情速查
 
-更详细的逐轮拆解见 [`docs/company-checklists.md`](./docs/company-checklists.md)。
+以下为高频投递代表公司，完整 **19 家互联网大厂 / 大模型 / 具身智能 / 智驾 / AI 芯片逐轮拆解** 见 [`docs/company-checklists.md`](./docs/company-checklists.md)。
 
-| 公司 / 业务线 | 常见轮次 | 高频手撕 / 机考特征 | 重点深挖方向 | 完整考情指南 |
+| 公司 / 赛道 | 常见轮次 | 高频手撕 / 机考特征 | 重点深挖方向 | 完整考情指南 |
 | :--- | :--- | :--- | :--- | :--- |
-| **字节跳动**（豆包大模型 / 火山引擎 / 抖音） | 3 轮技术面 + HR | 飞书在线共享编码，每轮必考 1–2 道 Medium/Hard | 高并发限流、分布式缓存、大模型 Attention / KV Cache / RAG 工程 | [字节跳动面试全拆解](https://kuaimianai.com/blog/bytedance-interview-guide) |
-| **腾讯**（WXG / TEG / CSIG / IEG） | 2–3 轮技术面 + 面委 + HR | 偏重工程实战编码、数据结构手写与复杂场景设计 | C++/Go/Java 底层原理、网络协议、海量数据去重与存储架构 | [腾讯技术面高频考点](https://kuaimianai.com/blog/tencent-interview-guide) |
-| **华为 OD / 华为校招** | 机考 3 题 + 性格测试 + 2 轮技术 + 主管面 | 牛客机考 400 分制（100+100+200），模拟/BFS/贪心高频 | 机考原题复盘讲解、数据结构基础、代码健壮性与工程习惯 | [华为 OD 机考与面试攻略](https://kuaimianai.com/blog/huawei-od-exam-guide) |
-| **阿里巴巴 / 蚂蚁 / 淘天** | 2–3 轮技术面 + 交叉面 + HR | 注重业务建模与复杂度分析 | 微服务治理、JVM/事务一致性、高可用演练与线上排障复盘 | [大厂高频面试题库](https://kuaimianai.com/interview-questions) |
-| **金融科技 / 国央企科技岗** | 笔试（行测+专业）+ 群面/结构化 + 技术面 | 专业知识客观题 + 综合素质测评 | 数据库 SQL、信息安全基础、金融业务稳定性与合规意识 | [高频岗位真题库](https://kuaimianai.com/interview-questions) |
+| **字节跳动**（豆包 / 火山 / 抖音） | 3 轮技术 + HR | 飞书在线共享编码，每轮 1–2 道 Medium/Hard | 高并发限流、分布式缓存、Attention / KV Cache / RAG | [字节跳动面试攻略](https://kuaimianai.com/blog/bytedance-interview-guide) |
+| **腾讯**（WXG / TEG / CSIG / IEG） | 2–3 轮技术 + 面委 + HR | 工程实战编码、数据结构手写与复杂场景设计 | C++/Go/Java 底层、网络协议、海量数据去重与存储 | [腾讯技术面攻略](https://kuaimianai.com/blog/tencent-interview-guide) |
+| **阿里 / 蚂蚁集团** | 2–3 轮技术 + 交叉面 + HR | 业务建模、复杂度分析与系统高可用设计 | 微服务治理、事务一致性、OceanBase / 金融级稳定性 | [阿里攻略](https://kuaimianai.com/blog/alibaba-interview-guide) ｜ [蚂蚁攻略](https://kuaimianai.com/blog/antgroup-interview-guide) |
+| **华为校招 / 华为 OD** | 机考 3 题 + 综测 + 2 轮技术 + 主管面 | 牛客机考 400 分制（100+100+200），模拟/BFS/贪心高频 | 机考原题复盘优化、数据结构基础与代码健壮性 | [华为校招](https://kuaimianai.com/blog/huawei-interview-guide) ｜ [华为 OD 机考](https://kuaimianai.com/blog/huawei-od-exam-guide) |
+| **DeepSeek** | 强研究深度技术面 + 手写算子/模型 | 手推 Transformer/MLA/GRPO 与 PyTorch/CUDA 实战 | KV Cache 显存精算、MoE 负载均衡、推理框架与 RL 后训练 | [DeepSeek 面试攻略](https://kuaimianai.com/blog/deepseek-interview-guide) |
+| **美团 / 小红书 / 米哈游** | 2–3 轮技术 + HR | 高频工程场景手撕 + 业务压测与高并发排障 | LBS/履约、搜广推重排、游戏渲染与服务端高并发 | [美团](https://kuaimianai.com/blog/meituan-interview-guide) ｜ [小红书](https://kuaimianai.com/blog/xiaohongshu-interview-guide) ｜ [米哈游](https://kuaimianai.com/blog/mihoyo-exam-guide) |
+| **具身智能 / 智驾 / AI 芯片** | 硬核 C++/算法笔试 + 实机项目深挖 | 运控/SLAM/感知规控/算子开发与性能剖析 | Sim2Real、端到端 VLA、BEV/Occupancy、Verilog/算子调优 | [宇树](https://kuaimianai.com/blog/unitree-interview-guide) ｜ [智元](https://kuaimianai.com/blog/agibot-interview-guide) ｜ [地平线](https://kuaimianai.com/blog/horizon-robotics-interview-guide) ｜ [寒武纪](https://kuaimianai.com/blog/cambricon-exam-guide) |
 
 ---
 
@@ -57,13 +63,13 @@
 
 ### 2. 系统设计与高并发排障
 - **秒杀 / 抢券系统**：前端防重 → 网关限流 → Redis 预扣库存（Lua 原子脚本）→ MQ 异步落库 → 最终一致性对账。
-- **高并发缓存三件套**：缓存穿透（布隆过滤器 + 空值缓存）、击穿（互斥锁 / 逻辑过期）、雪崩（过期时间随机打散 + 多级缓存 + 熔断降级）。
+- **高并发缓存三件套**：缓存穿透（布隆过滤器 + 空值缓存）、击穿（互斥锁 / `singleflight` / 逻辑过期）、雪崩（过期时间随机打散 + 多级缓存 + 熔断降级）。
 - **线上故障复盘模板**：现象与止损（5 分钟内降级/回滚）→ 根因定位（指标/日志/链路追踪）→ 长期防复发机制（压测/告警/自动化巡检）。
 
 ### 3. 大模型与 AI 应用工程（2026–2027 新增必考）
-- **Transformer 基础**：Scaled Dot-Product Attention 推导、Multi-Head Attention、RoPE、KV Cache 显存估算。
-- **RAG 与 Agent 架构**：切分策略（Chunking）、混合检索（BM25 + 向量 + Rerank）、Tool Calling / MCP 协议与幻觉评估指标。
-- **推理优化**：vLLM PagedAttention、Continuous Batching、量化（AWQ / FP8）与首字延迟（TTFT）优化。
+- **Transformer 基础**：Scaled Dot-Product Attention 推导、GQA / MLA、RoPE、KV Cache 显存估算。
+- **RAG 与 Agent 架构**：切分策略（Chunking）、混合检索（BM25 + 向量 + Rerank）、Multi-Agent 编排、MCP 工具调用与 Eval 评测闭环。
+- **推理与后训练优化**：vLLM PagedAttention、PD 分离、Continuous Batching、FP8/AWQ 量化、DPO / GRPO 对齐与首字延迟（TTFT）优化。
 
 ### 4. 项目深挖（面试官必问 5 连击）
 1. 业务背景与你在团队里的真实角色边界是什么？
@@ -74,9 +80,30 @@
 
 ---
 
-## 四、简历 STAR 优化与避坑清单
+## 四、核心技术与 AI 岗位高频题库索引
 
-完整自检清单见 [`docs/resume-star-checklist.md`](./docs/resume-star-checklist.md)，也可直接使用 [免费简历模板库](https://kuaimianai.com/resume-templates)。
+完整 **31 个技术/AI/芯片/游戏岗位高频追问维度与题库直达表** 见 [`docs/role-question-banks.md`](./docs/role-question-banks.md)，涵盖：
+
+- **通用研发与客户端**：[后端开发](https://kuaimianai.com/interview-questions/backend-dev) · [Java](https://kuaimianai.com/interview-questions/java-dev) · [Go](https://kuaimianai.com/interview-questions/go-dev) · [C++](https://kuaimianai.com/interview-questions/cpp-dev) · [Rust](https://kuaimianai.com/interview-questions/rust-dev) · [前端](https://kuaimianai.com/interview-questions/frontend-dev) · [全栈](https://kuaimianai.com/interview-questions/fullstack-dev) · [iOS](https://kuaimianai.com/interview-questions/ios-dev) · [Android](https://kuaimianai.com/interview-questions/android-dev) · [鸿蒙](https://kuaimianai.com/interview-questions/harmonyos-dev)
+- **大模型与前沿算法**：[大模型工程师](https://kuaimianai.com/interview-questions/llm-engineer) · [AI Infra](https://kuaimianai.com/interview-questions/ai-infra-engineer) · [AI Agent](https://kuaimianai.com/interview-questions/ai-agent-engineer) · [RLHF/后训练](https://kuaimianai.com/interview-questions/llm-post-training-rlhf) · [搜广推](https://kuaimianai.com/interview-questions/recsys-algorithm) · [CV 多模态](https://kuaimianai.com/interview-questions/computer-vision-engineer) · [自动驾驶](https://kuaimianai.com/interview-questions/autonomous-driving-engineer) · [机器人/具身智能](https://kuaimianai.com/interview-questions/embodied-ai-engineer)
+- **基础设施 / 游戏 / 硬核硬件**：[云原生 K8s](https://kuaimianai.com/interview-questions/cloud-native-engineer) · [DevOps](https://kuaimianai.com/interview-questions/devops-engineer) · [数据开发](https://kuaimianai.com/interview-questions/data-engineer) · [网络安全](https://kuaimianai.com/interview-questions/cybersecurity) · [游戏客户端/服务端](https://kuaimianai.com/interview-questions/game-client-engineer) · [嵌入式/FPGA/IC验证](https://kuaimianai.com/interview-questions/embedded-dev) · [量化开发](https://kuaimianai.com/interview-questions/quant-dev) · [AI 产品经理](https://kuaimianai.com/interview-questions/ai-product-manager)
+
+---
+
+## 五、2027 新考型与求职实战手册
+
+针对 2027 春招与社招新增高频考察形态，已沉淀专项手册 [`docs/interview-playbooks.md`](./docs/interview-playbooks.md)：
+
+- **AI 编程机试（Vibe Coding）**：使用 Cursor / Claude Code / Windsurf 现场开发时的评分维度、拆解思路与「自证理解」追问模板（[完整指南](https://kuaimianai.com/blog/vibe-coding-cursor-interview-guide)）
+- **AI 视频初面通关**：北森 / 牛客 / 智鼎 / 海纳 AI 面试官评分机制、语速控制与 90 秒结构化答题框架（[完整指南](https://kuaimianai.com/blog/ai-interviewer-screening-guide)）
+- **双机位笔试与视频面试合规自检**：机位摆位角度、光线收音、断网应急与五大平台考前硬件检查表（[完整指南](https://kuaimianai.com/blog/dual-camera-proctoring-exam-guide)）
+- **社招高频拆弹**：离职原因体面话术（[完整指南](https://kuaimianai.com/blog/resign-reason-interview)）与入职背调流水/社保核验红线（[完整指南](https://kuaimianai.com/blog/background-check-guide)）
+
+---
+
+## 六、简历 STAR 优化与避坑清单
+
+完整 10 项发简历前自检表见 [`docs/resume-star-checklist.md`](./docs/resume-star-checklist.md)，也可参考 [免费求职简历模板库](https://kuaimianai.com/resume-templates)。
 
 - **S（Situation）**：一句话交代业务规模（日活/QPS/数据量），不要长篇大论抄公司介绍。
 - **T（Task）**：明确你负责的核心问题与目标约束。
@@ -85,23 +112,21 @@
 
 ---
 
-## 五、视频面试与双机位合规准备清单
-
-- **网络与音视频**：提前 15 分钟测试麦克风收音、摄像头光线与有线/稳定 Wi-Fi，关闭无关弹窗通知。
-- **双机位笔试/面试规范**：严格遵守主办方监考要求，提前确认副机位摆位角度、支架稳固度与电量，避免因设备断连或环境异常触发误判。详见：[双机位笔试与视频面试环境合规指南](https://kuaimianai.com/blog/dual-camera-proctoring-exam-guide)。
-
----
-
-## 六、免费备考资源与 AI 面试练习工具
+## 七、免费备考资源与 AI 面试练习工具
 
 如果你想把上面的考点落到真实开口演练与复盘，推荐使用本指南维护团队打造的 **[快面AI（AI快面）— 全流程 AI 面试助手](https://kuaimianai.com/)**：
 
 - **全流程面试备考**：[AI 面试助手产品介绍](https://kuaimianai.com/products/interview-copilot)（支持网页版及 [Windows / macOS 桌面端](https://kuaimianai.com/download)，注册即可免费试用）
 - **高拟真语音模拟面试**：[AI 模拟面试](https://kuaimianai.com/products/mock-interview)（结合简历与目标岗位 JD 逐轮深度追问 + 结构化评分复盘）
 - **大厂题库与简历资源**：[岗位高频面试题库](https://kuaimianai.com/interview-questions) ｜ [专业简历模板库](https://kuaimianai.com/resume-templates) ｜ [使用文档](https://kuaimianai.com/docs)
-- **选型参考**：[2026–2027 主流 AI 面试助手横评与选型指南](https://kuaimianai.com/blog/ai-interview-copilot-review-2026)
+- **选型参考**：[2026–2027 主流 AI 面试助手横向评测与选型指南](https://kuaimianai.com/blog/ai-interview-copilot-review)
 
 ---
+
+## 更新日志
+
+- **2026-12-30**：新增 [`docs/role-question-banks.md`](./docs/role-question-banks.md)（31 个核心技术/AI/芯片/游戏岗位高频追问索引）与 [`docs/interview-playbooks.md`](./docs/interview-playbooks.md)（Vibe Coding 机试、AI 视频初面、双机位合规自检、春招时间表与背调避坑）；扩充 [`docs/company-checklists.md`](./docs/company-checklists.md) 至 19 家互联网大厂及大模型/具身智能/智驾/芯片公司；全量 66 条参考链接实测 HTTP 200。
+- **2026-12-18**：仓库初始化上线，沉淀 2027 校招/社招时间线、技术面四大核心模块、字节/腾讯/华为 OD 逐轮检查表与简历 STAR 10 项自检清单。
 
 ## 贡献与交流
 
