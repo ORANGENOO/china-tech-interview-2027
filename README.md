@@ -5,7 +5,7 @@
 [![Website](https://img.shields.io/badge/官网-kuaimianai.com-FF6B00?style=flat-square)](https://kuaimianai.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
 [![Sync](https://img.shields.io/badge/同步周期-每周精选更新-brightgreen?style=flat-square)](#更新日志)
-[![Last Sync](https://img.shields.io/badge/最近更新-2026--12--30-blue?style=flat-square)](#更新日志)
+[![Last Sync](https://img.shields.io/badge/最近更新-2026--12--31-blue?style=flat-square)](#更新日志)
 
 ---
 
@@ -14,7 +14,7 @@
 1. [2027 春招提前批 / 暑期实习 / 社招时间线](#一2027-春招提前批--暑期实习--社招时间线)
 2. [主流大厂与硬科技公司面试考情速查](#二主流大厂与硬科技公司面试考情速查)（详见 [`docs/company-checklists.md`](./docs/company-checklists.md)）
 3. [技术面四大必考模块（算法 / 系统设计 / LLM 工程 / 项目深挖）](#三技术面四大必考模块)
-4. [核心技术与 AI 岗位高频题库索引（31 岗）](#四核心技术与-ai-岗位高频题库索引)（详见 [`docs/role-question-banks.md`](./docs/role-question-banks.md)）
+4. [核心技术与 AI 岗位高频题库索引（33 岗）](#四核心技术与-ai-岗位高频题库索引)（详见 [`docs/role-question-banks.md`](./docs/role-question-banks.md)）
 5. [2027 新考型与求职实战手册](#五2027-新考型与求职实战手册)（详见 [`docs/interview-playbooks.md`](./docs/interview-playbooks.md)）
 6. [简历 STAR 优化与避坑清单](#六简历-star-优化与避坑清单)（详见 [`docs/resume-star-checklist.md`](./docs/resume-star-checklist.md)）
 7. [免费备考资源与 AI 面试练习工具](#七免费备考资源与-ai-面试练习工具)
@@ -36,7 +36,7 @@
 
 ## 二、主流大厂与硬科技公司面试考情速查
 
-以下为高频投递代表公司，完整 **19 家互联网大厂 / 大模型 / 具身智能 / 智驾 / AI 芯片逐轮拆解** 见 [`docs/company-checklists.md`](./docs/company-checklists.md)。
+以下为高频投递代表公司，完整 **22 家互联网大厂 / 大模型 / 具身智能 / 智驾 / AI 芯片逐轮拆解** 见 [`docs/company-checklists.md`](./docs/company-checklists.md)。
 
 | 公司 / 赛道 | 常见轮次 | 高频手撕 / 机考特征 | 重点深挖方向 | 完整考情指南 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -82,7 +82,7 @@
 
 ## 四、核心技术与 AI 岗位高频题库索引
 
-完整 **31 个技术/AI/芯片/游戏岗位高频追问维度与题库直达表** 见 [`docs/role-question-banks.md`](./docs/role-question-banks.md)，涵盖：
+完整 **33 个技术/AI/芯片/游戏岗位高频追问维度与题库直达表** 见 [`docs/role-question-banks.md`](./docs/role-question-banks.md)，涵盖：
 
 - **通用研发与客户端**：[后端开发](https://kuaimianai.com/interview-questions/backend-dev) · [Java](https://kuaimianai.com/interview-questions/java-dev) · [Go](https://kuaimianai.com/interview-questions/go-dev) · [C++](https://kuaimianai.com/interview-questions/cpp-dev) · [Rust](https://kuaimianai.com/interview-questions/rust-dev) · [前端](https://kuaimianai.com/interview-questions/frontend-dev) · [全栈](https://kuaimianai.com/interview-questions/fullstack-dev) · [iOS](https://kuaimianai.com/interview-questions/ios-dev) · [Android](https://kuaimianai.com/interview-questions/android-dev) · [鸿蒙](https://kuaimianai.com/interview-questions/harmonyos-dev)
 - **大模型与前沿算法**：[大模型工程师](https://kuaimianai.com/interview-questions/llm-engineer) · [AI Infra](https://kuaimianai.com/interview-questions/ai-infra-engineer) · [AI Agent](https://kuaimianai.com/interview-questions/ai-agent-engineer) · [RLHF/后训练](https://kuaimianai.com/interview-questions/llm-post-training-rlhf) · [搜广推](https://kuaimianai.com/interview-questions/recsys-algorithm) · [CV 多模态](https://kuaimianai.com/interview-questions/computer-vision-engineer) · [自动驾驶](https://kuaimianai.com/interview-questions/autonomous-driving-engineer) · [机器人/具身智能](https://kuaimianai.com/interview-questions/embodied-ai-engineer)
@@ -125,6 +125,7 @@
 
 ## 更新日志
 
+- **2026-12-31**（周四精选同步）：[`docs/company-checklists.md`](./docs/company-checklists.md) 扩充至 22 家（新增 CVTE 视源股份、面壁智能 ModelBest、优必选 UBTECH）；[`docs/role-question-banks.md`](./docs/role-question-banks.md) 扩充至 33 岗（新增先进封装工程师、无人机飞控工程师）；[`docs/interview-playbooks.md`](./docs/interview-playbooks.md) 补充「面试遇到不会的问题如何拆解止损」实战手册；全量 72 条参考链接实测 HTTP 200。
 - **2026-12-30**：新增 [`docs/role-question-banks.md`](./docs/role-question-banks.md)（31 个核心技术/AI/芯片/游戏岗位高频追问索引）与 [`docs/interview-playbooks.md`](./docs/interview-playbooks.md)（Vibe Coding 机试、AI 视频初面、双机位合规自检、春招时间表与背调避坑）；扩充 [`docs/company-checklists.md`](./docs/company-checklists.md) 至 19 家互联网大厂及大模型/具身智能/智驾/芯片公司；全量 66 条参考链接实测 HTTP 200。
 - **2026-12-18**：仓库初始化上线，沉淀 2027 校招/社招时间线、技术面四大核心模块、字节/腾讯/华为 OD 逐轮检查表与简历 STAR 10 项自检清单。
 

@@ -43,3 +43,4 @@
 - **春招提前批 & 暑期实习节奏**：头部大厂 12 月底至次年 2 月陆续开放提前批与内推，3–4 月进入笔面试高峰。详见：[2027 春招提前批网申总表](https://kuaimianai.com/blog/spring-campus-recruitment-early-batch-guide) ｜ [2027 暑期实习月度作战表](https://kuaimianai.com/blog/summer-internship-spring-timeline)。
 - **社招离职原因体面话术**：聚焦「业务周期/架构成长空间/赛道聚焦」等中性正向表达，绝不吐槽前东家或前主管，并确保与推荐人/HR 口径完全一致。详见：[6 大高频社招离职原因拆弹话术表](https://kuaimianai.com/blog/resign-reason-interview)。
 - **入职背调红线自查**：提前核对社保缴纳记录、个税 App 薪资口径与离职证明日期，如实说明空窗期与兼职/外包经历，避免 Offer 阶段翻车。详见：[2027 入职背调核验红线与空窗期话术](https://kuaimianai.com/blog/background-check-guide)。
+- **面试遇到不会的问题如何拆解止损**：严禁硬编或直接放弃，按「坦诚知识边界 → 关联底层原理推理 → 给出线上验证与排查路径」三步化被动为主动。详见：[面试遇到不会的问题怎么高分应对](https://kuaimianai.com/blog/interview-dont-know-answer)。

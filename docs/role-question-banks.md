@@ -1,4 +1,4 @@
-# 2027 核心技术与 AI 岗位高频面试题库索引（31 岗精选）
+# 2027 核心技术与 AI 岗位高频面试题库索引（33 岗精选）
 
 > 本清单仅收录 **技术研发 / 大模型 AI / 基础设施 / 游戏 / 芯片硬件 / 技术向 AI 产品** 等核心技术岗位的公开高频考点与追问维度，便于考前快速自检知识盲区。
 >
@@ -60,5 +60,7 @@
 | **嵌入式开发** | RTOS 任务调度与优先级反转、DMA/中断与 SPI/I2C/CAN 总线、低功耗设计与驱动排障 | [嵌入式开发高频题库](https://kuaimianai.com/interview-questions/embedded-dev) |
 | **FPGA 数字逻辑** | Verilog 可综合风格、STA 时序收敛（Setup/Hold）、跨时钟域 CDC 处理与 AXI/PCIe 排障 | [FPGA 工程高频题库](https://kuaimianai.com/interview-questions/fpga-engineer) |
 | **IC 验证工程师** | UVM 平台架构、SystemVerilog 随机约束、功能/代码覆盖率收敛与低功耗 UPF 验证 | [IC 验证高频题库](https://kuaimianai.com/interview-questions/ic-verification) |
+| **先进封装工程师** | 2.5D/3D CoWoS 与 HBM 堆叠、TSV/微凸点工艺、热应力翘曲仿真与封装信号完整性 | [先进封装高频题库](https://kuaimianai.com/interview-questions/advanced-packaging-engineer) |
+| **无人机飞控工程师** | 多传感器 EKF 姿态解算、PID/LQR 闭环控制、RTOS 实时任务调度与抗风失控保护 | [无人机飞控高频题库](https://kuaimianai.com/interview-questions/uav-flight-control-engineer) |
 | **量化开发 / 量化研究** | C++/Python 低延迟交易链路、概率统计与随机过程、Alpha 因子构建与回测过拟合防范 | [量化开发高频题库](https://kuaimianai.com/interview-questions/quant-dev) |
 | **AI 产品经理** | Prompt 工程与 Badcase 闭环、LLM Eval 评测指标、RAG/Agent 场景边界与算力成本商业化 | [AI 产品经理高频题库](https://kuaimianai.com/interview-questions/ai-product-manager) |

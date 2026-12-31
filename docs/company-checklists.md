@@ -2,7 +2,7 @@
 
 > 配套资源：[快面AI（AI快面）官网](https://kuaimianai.com/) ｜ [岗位高频面试题库](https://kuaimianai.com/interview-questions) ｜ [AI 模拟面试演练](https://kuaimianai.com/products/mock-interview)
 >
-> 最近同步：2026-12-30（精选互联网大厂、大模型、具身智能、自动驾驶与芯片方向共 19 家高频技术雇主）
+> 最近同步：2026-12-31（精选互联网大厂、大模型、具身智能、自动驾驶与芯片/硬件方向共 22 家高频技术雇主）
 
 ---
 
@@ -75,26 +75,38 @@
 - **技术面**：极度重视第一性原理、C++ 底层、RTOS 实时系统、SLAM/视觉定位与真机调试排障经验。
 - **深度参考**：[大疆 DJI 2027 研发笔试与面试深挖清单](https://kuaimianai.com/blog/dji-interview-guide)
 
+### 15. CVTE 视源股份（嵌入式 / 音视频 / 软件硬件研发）
+- **笔面试重点**：C/C++ 底层与 Linux 驱动、RTOS 实时任务、音视频编解码链路与项目工程落地细节，节奏紧凑且重视动手排障能力。
+- **深度参考**：[CVTE 视源股份 2027 笔试与技术面攻略](https://kuaimianai.com/blog/cvte-exam-guide)
+
 ---
 
 ## 三、大模型 / 具身智能 / 自动驾驶 / AI 芯片
 
-### 15. DeepSeek
+### 16. DeepSeek
 - **技术面**：聚焦大模型底层架构（MLA / MoE / FP8 混合精度）、KV Cache 显存精算、RL 后训练（GRPO）以及 CUDA/PyTorch 高性能算子与推理集群优化。
 - **深度参考**：[DeepSeek 2027 AI Infra 与大模型算法面试攻略](https://kuaimianai.com/blog/deepseek-interview-guide)
 
-### 16. 宇树科技 Unitree
+### 17. 宇树科技 Unitree
 - **技术面**：具身智能运控算法（MPC/WBC/强化学习 Sim2Real）、实时 C++ 工程、电机驱动与嵌入式通信协议。
 - **深度参考**：[宇树科技 Unitree 2027 机器人研发面试攻略](https://kuaimianai.com/blog/unitree-interview-guide)
 
-### 17. 智元机器人 Agibot
+### 18. 智元机器人 Agibot
 - **技术面**：具身大模型 VLA、双足/人形运控、感知建图与真机低延迟部署闭环。
 - **深度参考**：[智元机器人 Agibot 2027 具身智能面试指南](https://kuaimianai.com/blog/agibot-interview-guide)
 
-### 18. 地平线 Horizon Robotics / Momenta（自动驾驶）
+### 19. 地平线 Horizon Robotics / Momenta（自动驾驶）
 - **技术面**：BEV / Occupancy 感知网络、端到端规划控制（PnC）、模型量化剪枝与车端高性能 C++ 手撕。
 - **深度参考**：[地平线 2027 智驾芯片与算法攻略](https://kuaimianai.com/blog/horizon-robotics-interview-guide) ｜ [Momenta 2027 端到端与规控攻略](https://kuaimianai.com/blog/momenta-interview-guide)
 
-### 19. 寒武纪 Cambricon（AI 芯片）
+### 20. 寒武纪 Cambricon（AI 芯片）
 - **笔面试重点**：C/C++ 底层、AI 算子开发与内存层级优化、数字 IC/Verilog 验证与编译器工具链。
 - **深度参考**：[寒武纪 2027 AI 芯片与算子研发笔面试攻略](https://kuaimianai.com/blog/cambricon-exam-guide)
+
+### 21. 面壁智能 ModelBest（端侧大模型 / 多模态 VLM）
+- **技术面**：聚焦 MiniCPM 端侧高效架构、端云协同与量化剪枝加速、VLM 多模态对齐以及低显存推理部署工程。
+- **深度参考**：[面壁智能 ModelBest 2027 端侧大模型面试攻略](https://kuaimianai.com/blog/modelbest-interview-guide)
+
+### 22. 优必选 UBTECH（人形机器人 / SLAM / 运动控制）
+- **技术面**：重点考察人形机器人全身运动控制、SLAM 定位建图与退化恢复、传感器标定及真机闭环稳定性调试。
+- **深度参考**：[优必选 UBTECH 2027 机器人研发面试攻略](https://kuaimianai.com/blog/ubtech-interview-guide)
